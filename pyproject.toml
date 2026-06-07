@@ -23,3 +23,6 @@ timetable = "scheduler.__main__:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["scheduler*"]
